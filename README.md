@@ -1,69 +1,111 @@
-# QuickCart - A simple eCommerce website
+# 🛒 QuickCart – E-commerce Web Application
 
-QuickCart is an open-source **Next.js eCommerce frontend** project.  
-It provides a modern, fast and customizable shopping UI.  
-This repo is **frontend only** – contributors can improve the design, add new pages, animations and more.
+## 1. Project Overview
 
----
+QuickCart is a modern e-commerce web application built using Next.js and React. It provides a user friendly shopping interface where customers can explore products and interact with an online shopping experience.
 
-## Features
+This project is originally developed  as a reference project for learning, understanding, and further customization.
 
--   Built with **Next.js + Tailwind CSS**
--   Responsive design
--   Reusable components
--   Customizable layouts and colors
--   Open for contributions (UI/UX, animations, themes, layouts etc.)
 
----
+## 2. Technology Stack
 
-## Getting Started
+| Technology | Purpose |
+|---|---|
+| Next.js | Application framework and routing |
+| React.js | Component-based UI development |
+| JavaScript | Application logic |
+| Tailwind CSS | Styling and responsive design |
+| Node.js | JavaScript runtime |
+| npm | Dependency management |
 
-1. Clone the repo
+## 3. Project Architecture
 
-    ```bash
-    git clone https://github.com/GreatStackDev/QuickCart.git
-    cd QuickCart
-    ```
+The application follows a component-based architecture using Next.js.
 
-2. Install dependencies
+```text
+QuickCart
+│
+├── app/
+│   ├── page.js
+│   ├── layout.js
+│   └── globals.css
+│
+├── components/
+│   └── Reusable UI Components
+│
+├── context/
+│   └── Global State Management
+│
+├── lib/
+│   └── Helper Functions
+│
+├── public/
+│   └── Static Assets
+│
+└── package.json
+```
 
-    ```bash
-    npm install
-    ```
+## 4. How the Application Works
 
-3. Run locally
+### App Directory
+The `app` directory manages the main application structure, routing, layouts, and pages.
 
-    ```bash
-    npm run dev
-    ```
+- `page.js`: Main homepage.
+- `layout.js`: Shared application layout.
+- `globals.css`: Global styling.
 
----
+### Components
+The `components` directory contains reusable React components. These components help maintain a consistent UI and reduce code duplication.
 
-## Contributing
+### Context
+The `context` directory manages shared application states and allows different components to access common data.
 
-We welcome all kinds of contributions! You can:
+### Lib
+The `lib` directory contains reusable helper functions and supporting application logic.
 
-- Create new pages
-- Improve layouts
-- Add animations and transitions
-- Enhance responsiveness
-- Refactor components
-- Suggest new UI/UX ideas
-- Add themes or color variations
-- Introduce accessibility improvements
-- Add filtering/search features
-- Improve documentation
+### Public
+The `public` directory stores static assets such as images, icons, and other resources used by the application.
 
-Check out [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+### Package.json
+Contains project dependencies, package information, and scripts required to run the application.
 
----
+## 5. Application Workflow
 
-## License
+```text
+          USER
+            |
+            v
+       NEXT.JS APP
+            |
+            v
+       APP ROUTING
+            |
+            v
+      REACT COMPONENTS
+            |
+       +----+----+
+       |         |
+       v         v
+     CONTEXT   UI DATA
+       |         |
+       +----+----+
+            |
+            v
+       USER INTERFACE
+```
 
-This project is licensed under the **MIT License**.
+1. The user opens the website.
+2. Next.js loads the requested page.
+3. React renders the required components.
+4. Context provides shared application state where needed.
+5. The user interacts with the interface.
+6. React updates the UI based on application state.
 
----
+## 6. Current Project Scope
 
-## 🌟 Contributors
+The original QuickCart repository is a frontend-focused implementation.
 
-Thanks to everyone who contributes to **QuickCart**!
+It demonstrates the user interface and frontend application structure of an e-commerce platform.
+
+Backend services, database integration, authentication, and order processing should be treated as separate integrations unless implemented in the application.
+
